@@ -11,7 +11,7 @@ window.SITE_CONTENT = {
 
     // Short bio shown on the Homepage (supports simple HTML links)
     homeBio: [
-      "Hi, I'm Minwoo. Welcome to my corner of the internet — a quiet place where I share occasional essays, notes on things I'm learning, and projects I'm working on.",
+      "Hi, I'm Minwoo. I share occasional essays, notes on things I study.",
       "You can read more <a href=\"about.html\">about me</a>, browse my <a href=\"essays.html\">essays</a>, or reach out anytime via email."
     ],
 
